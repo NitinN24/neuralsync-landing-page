@@ -20,7 +20,7 @@ A modern, high-converting SaaS landing page built with pure HTML, CSS, and JavaS
 
 ## 📱 Live Demo
 
-[View Live Demo](https://your-username.github.io/neuralsync-landing)
+[Live Demo](https://nitinn24.github.io/neuralsync-landing-page)
 
 ## 🏃‍♂️ Quick Start
 
